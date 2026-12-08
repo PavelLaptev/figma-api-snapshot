@@ -1,6 +1,6 @@
 {
   "name": "figma-api-snapshot",
-  "version": "1.278.0",
+  "version": "1.279.0",
   "description": "Crawl and compress Figma Plugin API docs into LLM-friendly local datasets",
   "type": "module",
   "private": true,
