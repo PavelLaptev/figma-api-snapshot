@@ -11647,7 +11647,7 @@ Wait to save
 async function example() {  await figma.createRectangle();  await new Promise(r => setTimeout(r, 1000)); // wait for 1 second  await figma.saveVersionHistoryAsync('v1');  figma.closePlugin();}
 ```
 
-Typically, manual changes that precede the execution of `saveVersionHistoryAsync()` will be included. If you want to use `saveVersionHistoryAsync()` before the plugin makes additional changes, make sure to use the method with an async/await or a Promise.
+Typically, manual changes that precede the execution of `saveVersionHistoryAsync()` will be included. If you want to use `saveVersionHistoryAsync()` before the plugin makes additional changes, make sure to use the method with an async/await or a Promise. In the MCP runtime, this is a compatibility no-op when the version history MCP tool is enabled. It resolves without a version; use the save\_file\_version\_history MCP tool to save a version.
 
 [
 
@@ -58072,12 +58072,6 @@ The color of the noise effect.
 ### visible: boolean \[readonly\]
 
 Whether the noise effect is visible.
-
-* * *
-
-### blendMode: [BlendMode](/docs/plugins/api/BlendMode/) \[readonly\]
-
-The blend mode of the noise.
 
 * * *
 
